@@ -1,3 +1,7 @@
+## 6.3.4
+
+- [Android] Removed the unused Kotlin Gradle Plugin classpath entry from the plugin's build script
+
 ## 6.3.3
 
 - [Android] Migrated to built-in Kotlin: the plugin no longer applies the Kotlin Gradle Plugin, which clears Flutter's "plugins that apply KGP" warning on AGP 9 (#93). Apps on AGP 8 or with `android.builtInKotlin=false` keep building: Flutter applies the app's KGP to the plugin
