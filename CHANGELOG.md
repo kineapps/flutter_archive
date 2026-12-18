@@ -1,3 +1,8 @@
+## 6.3.3
+
+- [Android] Migrated to built-in Kotlin: the plugin no longer applies the Kotlin Gradle Plugin, which clears Flutter's "plugins that apply KGP" warning on AGP 9 (#93). Apps on AGP 8 or with `android.builtInKotlin=false` keep building: Flutter applies the app's KGP to the plugin
+- [Example] Updated the Android example to AGP 9.3.1, Gradle 9.5.0 and KGP 2.4.20, which Flutter 3.50 builds without version warnings
+
 ## 6.3.2
 
 - [iOS][macOS] Relaxed the ZIPFoundation dependency from an exact 0.9.19 pin to a flexible constraint (SwiftPM `.upToNextMinor(from: "0.9.19")`, CocoaPods `~> 0.9.19`) (#91)
